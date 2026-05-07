@@ -264,7 +264,13 @@ ul { list-style: none; }
     .nav-toggle.active span:nth-child(2) { opacity: 0; }
     .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
     .services-grid { grid-template-columns: 1fr; }
-    .hero-stats { gap: 1.2rem; }
+    .hero-title { font-size: 2.2rem; margin-bottom: 0.8rem; }
+    .hero-subtitle { margin-bottom: 1.5rem; }
+    .hero-actions { flex-direction: column; width: 100%; gap: 1rem; margin-bottom: 2rem; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+    .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; width: 100%; }
+    .hero-stats .stat:last-child { grid-column: span 2; }
+    .hero-scroll-indicator { display: none; }
     .stat-divider { display: none; }
     .footer-grid { grid-template-columns: 1fr; }
     .section { padding: 4rem 0; }
