@@ -94,7 +94,7 @@ if (contactForm) {
         const formSuccess = document.getElementById('formSuccess');
         const submitBtn = contactForm.querySelector('.form-submit');
         submitBtn.disabled = true;
-        submitBtn.innerHTML = '<i class="ph ph-spinner"></i> Enviando...';
+        submitBtn.innerHTML = '<i class="ph ph-spinner"></i> Enviando solicitud...';
         setTimeout(() => {
             contactForm.style.display = 'none';
             formSuccess.classList.add('show');
@@ -105,7 +105,7 @@ if (contactForm) {
                 formSuccess.classList.remove('show');
                 formSuccess.style.display = 'none';
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = '<i class="ph ph-paper-plane-tilt"></i> Enviar Mensaje';
+                submitBtn.innerHTML = '<i class="ph ph-paper-plane-tilt"></i> Solicitar demo';
             }, 4000);
         }, 1200);
     });

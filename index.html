@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Barbería premium con los mejores servicios de corte, barba y estilismo. Reserva tu cita por WhatsApp y vive la experiencia de un cuidado personal de élite.">
-    <meta name="keywords" content="barbería, corte de cabello, barba, estilismo, grooming, cita, reserva">
-    <title>BarberStudio — Barbería Premium</title>
+    <meta name="description" content="Chatbot de agendamiento para barberías. Automatiza citas 24/7, reduce ausencias y mejora el flujo de trabajo con reportes e integraciones.">
+    <meta name="keywords" content="barberías, chatbot, agendamiento, citas, automatización, flujo de trabajo, crecimiento, WhatsApp">
+    <title>BarberFlow — Chatbot de Citas para Barberías</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
@@ -25,7 +25,7 @@
             <div class="loader-scissors">
                 <i class="ph ph-scissors"></i>
             </div>
-            <span class="loader-text">BarberStudio</span>
+            <span class="loader-text">BarberFlow</span>
         </div>
     </div>
 
@@ -33,17 +33,19 @@
     <nav id="navbar" class="navbar">
         <div class="nav-container">
             <a href="#hero" class="nav-logo">
-                <span class="logo-accent">Barber</span>Studio
+                <span class="logo-accent">Barber</span>Flow
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#hero" class="nav-link active">Inicio</a></li>
-                <li><a href="#about" class="nav-link">Nosotros</a></li>
-                <li><a href="#services" class="nav-link">Servicios</a></li>
-                <li><a href="#gallery" class="nav-link">Galería</a></li>
-                <li><a href="#testimonials" class="nav-link">Reseñas</a></li>
-                <li><a href="#location" class="nav-link">Ubicación</a></li>
+                <li><a href="#about" class="nav-link">Solución</a></li>
+                <li><a href="#services" class="nav-link">Funcionalidades</a></li>
+
+                <li><a href="#testimonials" class="nav-link">Casos</a></li>
+                <li><a href="#location" class="nav-link">Implementación</a></li>
                 <li><a href="#contact" class="nav-link">Contacto</a></li>
             </ul>
+
+            <a href="#contact" class="nav-cta">Solicitar demo</a>
 
             <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
                 <span></span><span></span><span></span>
@@ -54,39 +56,38 @@
     <!-- ===== HERO ===== -->
     <section id="hero" class="hero">
         <div class="hero-bg">
-            <img src="images/hero-bg.png" alt="Barbershop tools" class="hero-bg-img">
+            <img src="images/hero-bg.png" alt="Herramientas de barbería" class="hero-bg-img">
             <div class="hero-overlay"></div>
         </div>
         <div class="hero-content">
             <h1 class="hero-title" data-animate="fade-up">
-                El Arte de la <br><span class="text-gradient">Barbería Moderna</span>
+                Automatiza tus citas con un <br><span class="text-gradient">chatbot para barberías</span>
             </h1>
             <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
-                Estilo, precisión y cuidado personal elevados a otro nivel. 
-                Tu mejor versión comienza aquí.
+                Atiende 24/7, reduce ausencias y ordena el flujo de trabajo en tu barbería en días.
             </p>
             <div class="hero-actions" data-animate="fade-up" data-delay="400">
-                <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20una%20cita" target="_blank" class="btn btn-primary btn-glow">
-                    <i class="ph ph-whatsapp-logo"></i> Reservar Cita
+                <a href="https://wa.me/34600123456?text=Hola%2C%20quiero%20agendar%20una%20demo%20del%20chatbot%20para%20mi%20barber%C3%ADa" target="_blank" class="btn btn-primary btn-glow">
+                    <i class="ph ph-whatsapp-logo"></i> Solicitar demo
                 </a>
                 <a href="#services" class="btn btn-outline">
-                    Ver Servicios <i class="ph ph-arrow-right"></i>
+                    Ver cómo funciona <i class="ph ph-arrow-right"></i>
                 </a>
             </div>
             <div class="hero-stats" data-animate="fade-up" data-delay="600">
                 <div class="stat">
-                    <span class="stat-number" data-count="2500">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label">Clientes Felices</span>
+                    <span class="stat-number" data-count="180">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Barberías activas</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat">
-                    <span class="stat-number" data-count="8">0</span>
-                    <span class="stat-label">Años de Experiencia</span>
+                    <span class="stat-number" data-count="12400">0</span>
+                    <span class="stat-label">Citas automatizadas/mes</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat">
-                    <span class="stat-number" data-count="5">0</span>
-                    <span class="stat-label">Barberos Expertos</span>
+                    <span class="stat-number" data-count="18">0</span>
+                    <span class="stat-label">Horas ahorradas/semana</span>
                 </div>
             </div>
         </div>
@@ -110,34 +111,34 @@
                     </div>
                 </div>
                 <div class="about-content" data-animate="slide-left">
-                    <span class="section-tag"><i class="ph ph-scissors"></i> Sobre Nosotros</span>
-                    <h2 class="section-title">Donde el estilo se encuentra con la <span class="text-gradient">tradición</span></h2>
+                    <span class="section-tag"><i class="ph ph-robot"></i> Sobre la solución</span>
+                    <h2 class="section-title">La plataforma que ordena tu agenda y acelera el <span class="text-gradient">crecimiento</span></h2>
                     <p class="about-text">
-                        En <strong>BarberStudio</strong> creemos que cada corte cuenta una historia. Nuestro equipo de barberos expertos combina técnicas clásicas con las últimas tendencias para crear looks únicos que reflejen tu personalidad.
+                        En <strong>BarberFlow</strong> ayudamos a barberías a gestionar citas sin esfuerzo. Nuestro chatbot atiende a tus clientes en WhatsApp y web, confirma reservas y mantiene tu equipo siempre informado.
                     </p>
                     <p class="about-text">
-                        Desde el momento en que cruzas nuestra puerta, te sumerges en una experiencia diseñada para relajarte y transformarte. Ambiente premium, productos de primera y atención personalizada.
+                        Configura servicios, horarios y barberos en una sola sesión y empieza a recibir reservas automáticas desde el mismo día.
                     </p>
                     <div class="about-features">
                         <div class="feature">
-                            <div class="feature-icon"><i class="ph ph-medal"></i></div>
+                            <div class="feature-icon"><i class="ph ph-chat-circle-dots"></i></div>
                             <div>
-                                <h4>Calidad Premium</h4>
-                                <p>Productos y herramientas de alta gama</p>
+                                <h4>Agenda 24/7</h4>
+                                <p>Reservas automáticas sin llamadas ni mensajes manuales</p>
                             </div>
                         </div>
                         <div class="feature">
-                            <div class="feature-icon"><i class="ph ph-clock-countdown"></i></div>
+                            <div class="feature-icon"><i class="ph ph-bell-ringing"></i></div>
                             <div>
-                                <h4>Puntualidad</h4>
-                                <p>Respetamos tu tiempo, siempre</p>
+                                <h4>Menos ausencias</h4>
+                                <p>Recordatorios y reprogramación automática</p>
                             </div>
                         </div>
                         <div class="feature">
-                            <div class="feature-icon"><i class="ph ph-hand-heart"></i></div>
+                            <div class="feature-icon"><i class="ph ph-chart-line-up"></i></div>
                             <div>
-                                <h4>Atención Personalizada</h4>
-                                <p>Cada cliente es único para nosotros</p>
+                                <h4>Control total</h4>
+                                <p>Panel con métricas por barbero, servicio y horario</p>
                             </div>
                         </div>
                     </div>
@@ -150,142 +151,107 @@
     <section id="services" class="services section">
         <div class="container">
             <div class="section-header" data-animate="fade-up">
-                <span class="section-tag"><i class="ph ph-sparkle"></i> Nuestros Servicios</span>
-                <h2 class="section-title">Servicios diseñados para <span class="text-gradient">tu estilo</span></h2>
-                <p class="section-desc">Elige entre nuestra amplia gama de servicios profesionales de barbería y grooming.</p>
+                <span class="section-tag"><i class="ph ph-sparkle"></i> Funcionalidades</span>
+                <h2 class="section-title">Automatiza tu agenda en <span class="text-gradient">minutos</span></h2>
+                <p class="section-desc">Tu barbería recibe reservas, confirma citas y mide resultados sin llamadas.</p>
             </div>
             <div class="services-grid">
                 <div class="service-card" data-animate="fade-up" data-delay="0">
-                    <div class="service-icon"><i class="ph ph-scissors"></i></div>
-                    <div class="service-price">15€</div>
-                    <h3 class="service-name">Corte Clásico</h3>
-                    <p class="service-desc">Corte personalizado con lavado, secado y estilizado profesional.</p>
+                    <div class="service-icon"><i class="ph ph-robot"></i></div>
+                    <div class="service-price">Atiende 24/7</div>
+                    <h3 class="service-name">Chatbot 24/7</h3>
+                    <p class="service-desc">Responde y agenda citas sin que tu equipo intervenga.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Consulta de estilo</li>
-                        <li><i class="ph ph-check-circle"></i> Lavado premium</li>
-                        <li><i class="ph ph-check-circle"></i> Estilizado final</li>
+                        <li><i class="ph ph-check-circle"></i> WhatsApp y web</li>
+                        <li><i class="ph ph-check-circle"></i> Respuestas al instante</li>
+                        <li><i class="ph ph-check-circle"></i> Datos del cliente guardados</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20un%20Corte%20Cl%C3%A1sico" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
                 <div class="service-card featured" data-animate="fade-up" data-delay="150">
-                    <div class="service-popular">Más Popular</div>
-                    <div class="service-icon"><i class="ph ph-crown"></i></div>
-                    <div class="service-price">25€</div>
-                    <h3 class="service-name">Corte + Barba</h3>
-                    <p class="service-desc">El combo perfecto: corte de cabello y perfilado de barba con productos premium.</p>
+                    <div class="service-popular">Más solicitado</div>
+                    <div class="service-icon"><i class="ph ph-calendar-check"></i></div>
+                    <div class="service-price">En 3 pasos</div>
+                    <h3 class="service-name">Agenda inteligente</h3>
+                    <p class="service-desc">El cliente elige servicio, barbero y hora en segundos.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Corte personalizado</li>
-                        <li><i class="ph ph-check-circle"></i> Perfilado de barba</li>
-                        <li><i class="ph ph-check-circle"></i> Toalla caliente</li>
-                        <li><i class="ph ph-check-circle"></i> Aceite para barba</li>
+                        <li><i class="ph ph-check-circle"></i> Horarios por barbero</li>
+                        <li><i class="ph ph-check-circle"></i> Duración por servicio</li>
+                        <li><i class="ph ph-check-circle"></i> Confirmación automática</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20Corte%20%2B%20Barba" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
                 <div class="service-card" data-animate="fade-up" data-delay="300">
-                    <div class="service-icon"><i class="ph ph-paint-brush-broad"></i></div>
-                    <div class="service-price">12€</div>
-                    <h3 class="service-name">Perfilado de Barba</h3>
-                    <p class="service-desc">Diseño y perfilado de barba con navaja y productos hidratantes.</p>
+                    <div class="service-icon"><i class="ph ph-bell-ringing"></i></div>
+                    <div class="service-price">Menos ausencias</div>
+                    <h3 class="service-name">Recordatorios automáticos</h3>
+                    <p class="service-desc">Reduce faltas y reprograma sin llamadas.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Diseño personalizado</li>
-                        <li><i class="ph ph-check-circle"></i> Toalla caliente</li>
-                        <li><i class="ph ph-check-circle"></i> Hidratación</li>
+                        <li><i class="ph ph-check-circle"></i> Recordatorios 24h y 2h</li>
+                        <li><i class="ph ph-check-circle"></i> Confirmar o reprogramar</li>
+                        <li><i class="ph ph-check-circle"></i> Lista de espera automática</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20Perfilado%20de%20Barba" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
                 <div class="service-card" data-animate="fade-up" data-delay="100">
-                    <div class="service-icon"><i class="ph ph-shooting-star"></i></div>
-                    <div class="service-price">18€</div>
-                    <h3 class="service-name">Corte Fade</h3>
-                    <p class="service-desc">Degradado profesional con diseño y acabado perfecto al detalle.</p>
+                    <div class="service-icon"><i class="ph ph-credit-card"></i></div>
+                    <div class="service-price">Cobro de señal</div>
+                    <h3 class="service-name">Pagos de señal</h3>
+                    <p class="service-desc">Asegura la cita con un pago simple.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Degradado preciso</li>
-                        <li><i class="ph ph-check-circle"></i> Diseño opcional</li>
-                        <li><i class="ph ph-check-circle"></i> Acabado premium</li>
+                        <li><i class="ph ph-check-circle"></i> Links de pago</li>
+                        <li><i class="ph ph-check-circle"></i> Políticas visibles</li>
+                        <li><i class="ph ph-check-circle"></i> Menos cancelaciones</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20Corte%20Fade" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
                 <div class="service-card" data-animate="fade-up" data-delay="250">
-                    <div class="service-icon"><i class="ph ph-baby"></i></div>
-                    <div class="service-price">10€</div>
-                    <h3 class="service-name">Corte Infantil</h3>
-                    <p class="service-desc">Cortes divertidos y modernos para los más pequeños de la casa.</p>
+                    <div class="service-icon"><i class="ph ph-chart-line-up"></i></div>
+                    <div class="service-price">Métricas claras</div>
+                    <h3 class="service-name">Reportes simples</h3>
+                    <p class="service-desc">Ve qué servicios y horarios venden más.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Ambiente amigable</li>
-                        <li><i class="ph ph-check-circle"></i> Paciencia extra</li>
-                        <li><i class="ph ph-check-circle"></i> Dulce de regalo</li>
+                        <li><i class="ph ph-check-circle"></i> Ocupación por día</li>
+                        <li><i class="ph ph-check-circle"></i> Servicios más vendidos</li>
+                        <li><i class="ph ph-check-circle"></i> Rendimiento por barbero</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20Corte%20Infantil" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
                 <div class="service-card" data-animate="fade-up" data-delay="400">
-                    <div class="service-icon"><i class="ph ph-diamond"></i></div>
-                    <div class="service-price">40€</div>
-                    <h3 class="service-name">Experiencia VIP</h3>
-                    <p class="service-desc">La experiencia completa: corte, barba, tratamiento capilar y facial.</p>
+                    <div class="service-icon"><i class="ph ph-plug"></i></div>
+                    <div class="service-price">Integraciones</div>
+                    <h3 class="service-name">Conecta lo que ya usas</h3>
+                    <p class="service-desc">Sincroniza con calendarios y herramientas.</p>
                     <ul class="service-includes">
-                        <li><i class="ph ph-check-circle"></i> Corte + Barba</li>
-                        <li><i class="ph ph-check-circle"></i> Tratamiento capilar</li>
-                        <li><i class="ph ph-check-circle"></i> Mascarilla facial</li>
-                        <li><i class="ph ph-check-circle"></i> Bebida premium</li>
+                        <li><i class="ph ph-check-circle"></i> Google Calendar</li>
+                        <li><i class="ph ph-check-circle"></i> CRM o POS</li>
+                        <li><i class="ph ph-check-circle"></i> Webhooks y API</li>
                     </ul>
-                    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20Experiencia%20VIP" target="_blank" class="service-book">
-                        Reservar <i class="ph ph-arrow-right"></i>
+                    <a href="#contact" class="service-book">
+                        Solicitar demo <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== GALLERY ===== -->
-    <section id="gallery" class="gallery section">
-        <div class="container">
-            <div class="section-header" data-animate="fade-up">
-                <span class="section-tag"><i class="ph ph-images"></i> Galería</span>
-                <h2 class="section-title">Nuestro <span class="text-gradient">trabajo habla</span> por nosotros</h2>
-                <p class="section-desc">Cada corte es una obra de arte. Mira algunos de nuestros trabajos más recientes.</p>
-            </div>
-            <div class="carousel" id="galleryCarousel" data-animate="fade-up">
-                <div class="carousel-track">
-                    <div class="carousel-slide active">
-                        <img src="images/services.png" alt="Estilos destacados" loading="lazy">
-                        <div class="carousel-caption"><span class="gallery-tag">Estilos Destacados</span></div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="images/gallery-1.png" alt="Corte fade profesional" loading="lazy">
-                        <div class="carousel-caption"><span class="gallery-tag">Corte Fade</span></div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="images/gallery-2.png" alt="Perfilado de barba" loading="lazy">
-                        <div class="carousel-caption"><span class="gallery-tag">Perfilado de Barba</span></div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="images/gallery-3.png" alt="Corte clásico" loading="lazy">
-                        <div class="carousel-caption"><span class="gallery-tag">Corte Clásico</span></div>
-                    </div>
-                </div>
-                <button class="carousel-btn carousel-prev" aria-label="Anterior"><i class="ph ph-caret-left"></i></button>
-                <button class="carousel-btn carousel-next" aria-label="Siguiente"><i class="ph ph-caret-right"></i></button>
-                <div class="carousel-dots" id="galleryDots"></div>
-            </div>
-        </div>
-    </section>
 
     <!-- ===== TESTIMONIALS ===== -->
     <section id="testimonials" class="testimonials section">
         <div class="container">
             <div class="section-header" data-animate="fade-up">
-                <span class="section-tag"><i class="ph ph-chat-teardrop-text"></i> Reseñas</span>
-                <h2 class="section-title">Lo que dicen nuestros <span class="text-gradient">clientes</span></h2>
+                <span class="section-tag"><i class="ph ph-storefront"></i> Casos reales</span>
+                <h2 class="section-title">Lo que dicen las <span class="text-gradient">barberías</span></h2>
             </div>
             <div class="testimonial-carousel" id="testimonialCarousel" data-animate="fade-up">
                 <div class="testimonial-track">
@@ -294,10 +260,10 @@
                             <div class="testimonial-stars">
                                 <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                             </div>
-                            <p class="testimonial-text">"El mejor corte que he tenido en mi vida. El ambiente es increíble y el equipo es súper profesional. 100% recomendado."</p>
+                            <p class="testimonial-text">"Antes se nos iban mensajes y perdíamos citas. Ahora el chatbot responde al instante y la agenda se llena sola."</p>
                             <div class="testimonial-author">
                                 <div class="author-avatar">CR</div>
-                                <div><h4 class="author-name">Carlos Ramírez</h4><span class="author-since">Cliente desde 2022</span></div>
+                                <div><h4 class="author-name">Carlos Ríos</h4><span class="author-since">Dueño, North Cut</span></div>
                             </div>
                         </div>
                     </div>
@@ -306,10 +272,10 @@
                             <div class="testimonial-stars">
                                 <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                             </div>
-                            <p class="testimonial-text">"La experiencia VIP es otra cosa. Sales sintiéndote como un millón de dólares. El trato es impecable."</p>
+                            <p class="testimonial-text">"En una semana tuvimos todo ordenado: servicios, horarios y recordatorios. Bajamos las ausencias y mejoró el flujo."</p>
                             <div class="testimonial-author">
                                 <div class="author-avatar">MG</div>
-                                <div><h4 class="author-name">Miguel García</h4><span class="author-since">Cliente desde 2021</span></div>
+                                <div><h4 class="author-name">Marta Gómez</h4><span class="author-since">Gerente, The Block</span></div>
                             </div>
                         </div>
                     </div>
@@ -318,10 +284,22 @@
                             <div class="testimonial-stars">
                                 <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                             </div>
-                            <p class="testimonial-text">"Llevo a mi hijo de 6 años y siempre sale feliz. Son muy pacientes con los niños y los cortes quedan geniales."</p>
+                            <p class="testimonial-text">"La reprogramación automática es oro. El cliente cambia el horario sin que mi equipo pierda tiempo."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">LP</div>
+                                <div><h4 class="author-name">Luis Pardo</h4><span class="author-since">Co-fundador, Real Barber</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Los reportes nos mostraron las horas pico y ajustamos turnos. Vendemos más sin saturar."</p>
                             <div class="testimonial-author">
                                 <div class="author-avatar">AL</div>
-                                <div><h4 class="author-name">Andrea López</h4><span class="author-since">Cliente desde 2023</span></div>
+                                <div><h4 class="author-name">Andrea López</h4><span class="author-since">Administradora, Distrito 5</span></div>
                             </div>
                         </div>
                     </div>
@@ -330,22 +308,10 @@
                             <div class="testimonial-stars">
                                 <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                             </div>
-                            <p class="testimonial-text">"Vine de vacaciones a Las Palmas y fue la mejor barbería que encontré. Atención de primera y un degradado perfecto. ¡Volveré seguro!"</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">JP</div>
-                                <div><h4 class="author-name">Javier Pérez</h4><span class="author-since">Cliente desde 2024</span></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-slide">
-                        <div class="testimonial-card">
-                            <div class="testimonial-stars">
-                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
-                            </div>
-                            <p class="testimonial-text">"El tratamiento capilar me dejó el pelo increíble. Se nota que usan productos de primera calidad. El mejor sitio de Canarias."</p>
+                            <p class="testimonial-text">"Implementación rápida y soporte cercano. Ya no dependemos del teléfono para agendar."</p>
                             <div class="testimonial-author">
                                 <div class="author-avatar">RM</div>
-                                <div><h4 class="author-name">Roberto Medina</h4><span class="author-since">Cliente desde 2023</span></div>
+                                <div><h4 class="author-name">Roberto Medina</h4><span class="author-since">Dueño, Studio 21</span></div>
                             </div>
                         </div>
                     </div>
@@ -362,40 +328,67 @@
         <div class="container">
             <div class="location-grid">
                 <div class="location-info" data-animate="slide-right">
-                    <span class="section-tag"><i class="ph ph-map-pin"></i> Encuéntranos</span>
-                    <h2 class="section-title">Visítanos en nuestro <span class="text-gradient">estudio</span></h2>
+                    <span class="section-tag"><i class="ph ph-rocket-launch"></i> Implementación</span>
+                    <h2 class="section-title">Lanzamos tu chatbot en <span class="text-gradient">7 días</span></h2>
                     <div class="info-cards">
                         <div class="info-card">
-                            <div class="info-icon"><i class="ph ph-map-pin-line"></i></div>
+                            <div class="info-icon"><i class="ph ph-clipboard-text"></i></div>
                             <div>
-                                <h4>Dirección</h4>
-                                <p>Calle Triana 52, 35002<br>Las Palmas de Gran Canaria<br>Islas Canarias, España</p>
+                                <h4>Onboarding guiado</h4>
+                                <p>Configuramos servicios, duraciones, horarios y barberos en una sola sesión.</p>
                             </div>
                         </div>
                         <div class="info-card">
-                            <div class="info-icon"><i class="ph ph-clock"></i></div>
+                            <div class="info-icon"><i class="ph ph-headset"></i></div>
                             <div>
-                                <h4>Horario</h4>
-                                <p>Lun - Vie: 9:00 — 20:00<br>Sáb: 9:00 — 14:00<br>Dom: Cerrado</p>
+                                <h4>Acompañamiento</h4>
+                                <p>Soporte por WhatsApp y email durante el lanzamiento y después.</p>
                             </div>
                         </div>
                         <div class="info-card">
-                            <div class="info-icon"><i class="ph ph-phone"></i></div>
+                            <div class="info-icon"><i class="ph ph-shield-check"></i></div>
                             <div>
-                                <h4>Contacto</h4>
-                                <p>+34 928 123 456<br>info@barberstudio.es</p>
+                                <h4>Seguridad y respaldo</h4>
+                                <p>Datos cifrados, copias automáticas y acceso seguro para tu equipo.</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="location-map" data-animate="slide-left">
-                    <iframe
-                        src="https://www.google.com/maps?q=Calle+Triana+52,+Las+Palmas+de+Gran+Canaria,+Spain&output=embed"
-                        width="100%" height="100%"
-                        style="border:0; border-radius: 20px;"
-                        allowfullscreen="" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
+                    <div class="support-panel">
+                        <span class="support-tag"><i class="ph ph-rocket-launch"></i> Puesta en marcha</span>
+                        <h3 class="support-title">En 4 pasos</h3>
+                        <ul class="support-steps">
+                            <li>
+                                <span class="step-number">1</span>
+                                <div>
+                                    <h4>Diagnóstico rápido</h4>
+                                    <p>Revisamos tu agenda actual y los servicios que ofreces.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-number">2</span>
+                                <div>
+                                    <h4>Configuración</h4>
+                                    <p>Cargamos barberos, horarios, reglas y precios.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-number">3</span>
+                                <div>
+                                    <h4>Integraciones</h4>
+                                    <p>Conectamos WhatsApp, calendarios y tus herramientas.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-number">4</span>
+                                <div>
+                                    <h4>Lanzamiento</h4>
+                                    <p>Activamos el chatbot y medimos resultados desde el día uno.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -407,50 +400,50 @@
             <div class="contact-grid">
                 <div class="contact-info" data-animate="slide-right">
                     <span class="section-tag"><i class="ph ph-envelope-simple"></i> Contacto</span>
-                    <h2 class="section-title">¿Tienes alguna <span class="text-gradient">pregunta</span>?</h2>
-                    <p class="contact-desc">Escríbenos y te responderemos lo antes posible. También puedes contactarnos directamente por cualquiera de estos medios.</p>
+                    <h2 class="section-title">Agenda una <span class="text-gradient">demo</span></h2>
+                    <p class="contact-desc">Cuéntanos sobre tu barbería y te mostramos el chatbot en vivo. Ajustamos la configuración a tu equipo y flujo actual.</p>
                     <div class="contact-methods">
-                        <a href="https://wa.me/34928123456?text=Hola%2C%20tengo%20una%20consulta" target="_blank" class="contact-method">
+                        <a href="https://wa.me/34600123456?text=Hola%2C%20quiero%20agendar%20una%20demo" target="_blank" class="contact-method">
                             <div class="contact-method-icon whatsapp-bg"><i class="ph ph-whatsapp-logo"></i></div>
                             <div>
                                 <h4>WhatsApp</h4>
-                                <p>+34 928 123 456</p>
+                                <p>+34 600 123 456</p>
                             </div>
                         </a>
-                        <a href="tel:+34928123456" class="contact-method">
+                        <a href="tel:+34600123456" class="contact-method">
                             <div class="contact-method-icon"><i class="ph ph-phone"></i></div>
                             <div>
                                 <h4>Teléfono</h4>
-                                <p>+34 928 123 456</p>
+                                <p>+34 600 123 456</p>
                             </div>
                         </a>
-                        <a href="mailto:info@barberstudio.es" class="contact-method">
+                        <a href="mailto:hola@barberflow.com" class="contact-method">
                             <div class="contact-method-icon"><i class="ph ph-envelope"></i></div>
                             <div>
                                 <h4>Email</h4>
-                                <p>info@barberstudio.es</p>
+                                <p>hola@barberflow.com</p>
                             </div>
                         </a>
                         <div class="contact-method">
                             <div class="contact-method-icon"><i class="ph ph-map-pin"></i></div>
                             <div>
-                                <h4>Dirección</h4>
-                                <p>Calle Triana 52, Las Palmas</p>
+                                <h4>Cobertura</h4>
+                                <p>Atención remota en España y LATAM</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="contact-form-wrapper" data-animate="slide-left">
                     <form class="contact-form" id="contactForm">
-                        <h3 class="form-title">Envíanos un mensaje</h3>
+                        <h3 class="form-title">Solicitar demo</h3>
                         <div class="form-row">
                             <div class="form-group">
-                                <label for="contactName">Nombre</label>
+                                <label for="contactName">Nombre y cargo</label>
                                 <input type="text" id="contactName" placeholder="Tu nombre" required>
                             </div>
                             <div class="form-group">
-                                <label for="contactPhone">Teléfono</label>
-                                <input type="tel" id="contactPhone" placeholder="+34 600 000 000">
+                                <label for="contactPhone">WhatsApp</label>
+                                <input type="tel" id="contactPhone" placeholder="+34 600 123 456">
                             </div>
                         </div>
                         <div class="form-group">
@@ -458,28 +451,26 @@
                             <input type="email" id="contactEmail" placeholder="tu@email.com" required>
                         </div>
                         <div class="form-group">
-                            <label for="contactService">Servicio de interés</label>
+                            <label for="contactService">Interés principal</label>
                             <select id="contactService">
-                                <option value="">Selecciona un servicio</option>
-                                <option value="corte-clasico">Corte Clásico — 25€</option>
-                                <option value="corte-barba">Corte + Barba — 40€</option>
-                                <option value="barba">Perfilado de Barba — 20€</option>
-                                <option value="fade">Corte Fade — 35€</option>
-                                <option value="infantil">Corte Infantil — 15€</option>
-                                <option value="vip">Experiencia VIP — 60€</option>
+                                <option value="">Selecciona una opción</option>
+                                <option value="demo">Demo del chatbot</option>
+                                <option value="migracion">Migrar agenda actual</option>
+                                <option value="recordatorios">Recordatorios y pagos</option>
+                                <option value="integraciones">Integraciones</option>
                                 <option value="otro">Otro / Consulta general</option>
                             </select>
                         </div>
                         <div class="form-group">
                             <label for="contactMessage">Mensaje</label>
-                            <textarea id="contactMessage" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                            <textarea id="contactMessage" rows="4" placeholder="Cuéntanos cuántos barberos tienes y qué herramientas usas..." required></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary btn-glow form-submit">
-                            <i class="ph ph-paper-plane-tilt"></i> Enviar Mensaje
+                            <i class="ph ph-paper-plane-tilt"></i> Solicitar demo
                         </button>
                         <div class="form-success" id="formSuccess">
                             <i class="ph ph-check-circle"></i>
-                            <p>¡Mensaje enviado! Te responderemos pronto.</p>
+                            <p>¡Gracias! Te contactaremos para agendar la demo.</p>
                         </div>
                     </form>
                 </div>
@@ -492,10 +483,10 @@
         <div class="container">
             <div class="cta-box" data-animate="fade-up">
                 <div class="cta-content">
-                    <h2 class="cta-title">¿Listo para tu <span class="text-gradient">nuevo look</span>?</h2>
-                    <p class="cta-text">Reserva tu cita ahora mismo por WhatsApp y comienza tu transformación.</p>
-                    <a href="https://wa.me/34928123456?text=Hola%2C%20quiero%20reservar%20una%20cita" target="_blank" class="btn btn-primary btn-glow btn-large">
-                        <i class="ph ph-whatsapp-logo"></i> Reservar por WhatsApp
+                    <h2 class="cta-title">Activa tu chatbot de citas y gana <span class="text-gradient">tiempo</span></h2>
+                    <p class="cta-text">Implementación rápida, soporte cercano y resultados medibles desde la primera semana.</p>
+                    <a href="https://wa.me/34600123456?text=Hola%2C%20quiero%20agendar%20una%20demo" target="_blank" class="btn btn-primary btn-glow btn-large">
+                        <i class="ph ph-whatsapp-logo"></i> Solicitar demo por WhatsApp
                     </a>
                 </div>
             </div>
@@ -508,53 +499,53 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#hero" class="nav-logo">
-                        <span class="logo-accent">Barber</span>Studio
+                        <span class="logo-accent">Barber</span>Flow
                     </a>
-                    <p class="footer-desc">El arte de la barbería moderna. Estilo, precisión y cuidado personal en cada visita.</p>
+                    <p class="footer-desc">Chatbot de citas para barberías. Automatiza tu agenda, reduce ausencias y crece con datos.</p>
                     <div class="social-links">
                         <a href="#" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
                         <a href="#" class="social-link" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
                         <a href="#" class="social-link" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
-                        <a href="https://wa.me/1234567890" class="social-link" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                        <a href="https://wa.me/34600123456" class="social-link" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
                     </div>
                 </div>
                 <div class="footer-links-col">
                     <h4>Navegación</h4>
                     <ul>
                         <li><a href="#hero">Inicio</a></li>
-                        <li><a href="#about">Nosotros</a></li>
-                        <li><a href="#services">Servicios</a></li>
-                        <li><a href="#gallery">Galería</a></li>
+                        <li><a href="#about">Solución</a></li>
+                        <li><a href="#services">Funcionalidades</a></li>
+
                     </ul>
                 </div>
                 <div class="footer-links-col">
-                    <h4>Servicios</h4>
+                    <h4>Funcionalidades</h4>
                     <ul>
-                        <li><a href="#services">Corte Clásico</a></li>
-                        <li><a href="#services">Corte + Barba</a></li>
-                        <li><a href="#services">Corte Fade</a></li>
-                        <li><a href="#services">Experiencia VIP</a></li>
+                        <li><a href="#services">Chatbot 24/7</a></li>
+                        <li><a href="#services">Agenda inteligente</a></li>
+                        <li><a href="#services">Recordatorios</a></li>
+                        <li><a href="#services">Reportes</a></li>
                     </ul>
                 </div>
                 <div class="footer-links-col">
                     <h4>Contacto</h4>
                     <ul>
-                        <li><a href="tel:+34928123456"><i class="ph ph-phone"></i> +34 928 123 456</a></li>
-                        <li><a href="mailto:info@barberstudio.es"><i class="ph ph-envelope"></i> info@barberstudio.es</a></li>
-                        <li><a href="#location"><i class="ph ph-map-pin"></i> Calle Triana 52, Las Palmas</a></li>
+                        <li><a href="tel:+34600123456"><i class="ph ph-phone"></i> +34 600 123 456</a></li>
+                        <li><a href="mailto:hola@barberflow.com"><i class="ph ph-envelope"></i> hola@barberflow.com</a></li>
+                        <li><a href="#location"><i class="ph ph-map-pin"></i> Atención remota España y LATAM</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 BarberStudio. Todos los derechos reservados.</p>
+                <p>&copy; 2026 BarberFlow. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
 
     <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
-    <a href="https://wa.me/1234567890?text=Hola%2C%20quiero%20reservar%20una%20cita" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="Reservar por WhatsApp">
+    <a href="https://wa.me/34600123456?text=Hola%2C%20quiero%20agendar%20una%20demo" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="Solicitar demo por WhatsApp">
         <i class="ph-fill ph-whatsapp-logo"></i>
-        <span class="whatsapp-tooltip">¡Reserva tu cita!</span>
+        <span class="whatsapp-tooltip">Solicitar demo</span>
     </a>
 
     <script src="script.js"></script>
