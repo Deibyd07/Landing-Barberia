@@ -1,4 +1,4 @@
-# BarberFlow - Landing Page para Barberías
+# Next cut agency - Landing Page para Barberías
 
 Landing page moderna y responsiva enfocada en vender un **chatbot de agendamiento de citas** para barberías. El objetivo es ayudar a los negocios a mejorar su flujo de trabajo y crecer con automatización.
 
@@ -66,4 +66,4 @@ Si deseas llevar el proyecto al siguiente nivel, puedes considerar:
 - **SEO B2B**: Incluir esquema JSON-LD para software/servicios.
 
 ---
-*Desarrollado para BarberFlow.*
+*Desarrollado para Next cut agency.*
