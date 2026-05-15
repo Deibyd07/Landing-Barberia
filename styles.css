@@ -110,6 +110,24 @@ ul { list-style: none; }
 .feature-icon { width: 48px; height: 48px; border-radius: var(--radius-sm); background: rgba(200,164,86,0.1); border: 1px solid rgba(200,164,86,0.15); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; color: var(--accent); flex-shrink: 0; }
 .feature h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.15rem; }
 .feature p { font-size: 0.85rem; color: var(--text-muted); }
+/* ===== HIGH TICKET CARD ===== */
+.premium-card { margin-top: 2.5rem; padding: 2.6rem; border-radius: var(--radius); background: rgba(10,10,15,0.72); border: 1px solid rgba(219,183,101,0.28); box-shadow: 0 18px 45px rgba(0,0,0,0.35); position: relative; overflow: hidden; }
+.premium-section .premium-card { margin: 0 auto; max-width: 980px; }
+.premium-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient); }
+.premium-card-header { max-width: 720px; }
+.premium-card-tag { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0; border: 0; background: transparent; color: var(--accent); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 0.9rem; }
+.premium-card-title { font-family: var(--font-display); font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.15; margin-bottom: 0.6rem; }
+.premium-card-desc { color: var(--text-secondary); margin-bottom: 1rem; }
+.premium-card-price { display: block; margin-top: 0.4rem; font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--accent); letter-spacing: 0.5px; }
+.premium-card-grid { margin-top: 2rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+.premium-card-block { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius-sm); padding: 1.4rem; }
+.premium-card-block h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.35rem; }
+.premium-card-subtitle { color: var(--text-muted); margin-bottom: 0.8rem; }
+.premium-card-list { display: grid; gap: 0.5rem; }
+.premium-card-list li { color: var(--text-secondary); font-size: 0.92rem; display: flex; align-items: center; gap: 0.5rem; }
+.premium-card-list li i { color: var(--accent); font-size: 1rem; }
+.premium-card-cta { margin-top: 2rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.premium-card-note { color: var(--text-muted); font-size: 0.85rem; }
 
 /* ===== SERVICES ===== */
 .services { background: transparent; position: relative; z-index: 1; }
@@ -262,6 +280,7 @@ ul { list-style: none; }
 @media (max-width: 992px) {
     .about-grid, .location-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .premium-card-grid { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
     .testimonial-carousel .carousel-prev { left: -10px; }
     .testimonial-carousel .carousel-next { right: -10px; }
@@ -289,6 +308,7 @@ ul { list-style: none; }
     .stat-divider { display: none; }
     .footer-grid { grid-template-columns: 1fr; }
     .section { padding: 4rem 0; }
+    .premium-card { padding: 2rem; }
     .testimonial-carousel .carousel-prev { left: 0.5rem; }
     .testimonial-carousel .carousel-next { right: 0.5rem; }
     .carousel-btn { width: 40px; height: 40px; font-size: 1rem; }

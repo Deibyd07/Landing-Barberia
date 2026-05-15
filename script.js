@@ -105,7 +105,7 @@ if (contactForm) {
                 formSuccess.classList.remove('show');
                 formSuccess.style.display = 'none';
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = '<i class="ph ph-paper-plane-tilt"></i> Solicitar demo';
+                submitBtn.innerHTML = '<i class="ph ph-paper-plane-tilt"></i> Agenda tu cita';
             }, 4000);
         }, 1200);
     });
