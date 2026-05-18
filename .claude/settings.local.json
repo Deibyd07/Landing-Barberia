@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const p = require\\('./node_modules/@supabase/supabase-js/package.json'\\); console.log\\(p.version\\)\")",
+      "Bash(node *)",
+      "Bash(npx tsc *)",
+      "Bash(npx claude-code-templates@latest --skill creative-design/frontend-design)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest add table card badge tabs dialog input select label separator skeleton toast --yes)",
+      "PowerShell(Get-ChildItem -Recurse \"C:\\\\Users\\\\Deibyd\\\\Desktop\\\\Proyectos\\\\Landing Barberias\\\\nextcut\\\\components\" -ErrorAction SilentlyContinue | Where-Object { !$_.PSIsContainer } | Select-Object -ExpandProperty FullName; Get-ChildItem -Recurse \"C:\\\\Users\\\\Deibyd\\\\Desktop\\\\Proyectos\\\\Landing Barberias\\\\nextcut\\\\lib\" -ErrorAction SilentlyContinue | Where-Object { !$_.PSIsContainer } | Select-Object -ExpandProperty FullName)",
+      "Bash(npm run *)",
+      "Bash(findstr \"react-query\\\\|tanstack\\\\|swr\")",
+      "Bash(npx next *)",
+      "Bash(curl -s -o /dev/null -w \"%{time_total}s\\\\n\" http://localhost:3000/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"%{time_total}s\\\\n\" http://localhost:3000/dashboard/barberias)",
+      "Bash(curl -s -o /dev/null -w \"%{time_total}s\\\\n\" http://localhost:3000/dashboard/citas)",
+      "Bash(grep -E \"GET /dashboard|ms$|compiled\" /tmp/nextdev.log)",
+      "Bash(curl -s -o /dev/null -w \"dashboard: %{time_total}s\\\\n\" http://localhost:3000/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"barberias: %{time_total}s\\\\n\" http://localhost:3000/dashboard/barberias)",
+      "Bash(curl -s -o /dev/null -w \"citas: %{time_total}s\\\\n\" http://localhost:3000/dashboard/citas)",
+      "Bash(curl -s -o /dev/null -w \"clientes: %{time_total}s\\\\n\" http://localhost:3000/dashboard/clientes)",
+      "Bash(curl -s -o /dev/null -w \"suscripciones: %{time_total}s\\\\n\" http://localhost:3000/dashboard/suscripciones)",
+      "Bash(pkill -f \"next dev\")"
+    ]
+  }
+}
